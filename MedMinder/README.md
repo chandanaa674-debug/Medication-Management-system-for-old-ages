@@ -17,7 +17,7 @@ You can view or download the complete project report from the link below:<br/><b
 <h2>🚀 Live Demo</h2>
 <ul>
   <li><strong>Website:</strong> <a href="https://medminder-s4.web.app" target="_blank">https://medminder-s4.web.app</a></li>
-  <li><strong>GitHub Repository:</strong> <a href="https://github.com/ratulexe/MedMindder" target="_blank">https://github.com/ratulexe/MedMindder</a></li>
+  <li><strong>GitHub Repository:</strong> <a href="https://github.com/chandanaa674-debug/Medication-Management-system-for-old-ages.git" target="_blank">https://github.com/ratulexe/MedMindder</a></li>
 </ul>
 <p><strong>⚠️ Security Note:</strong> Sensitive environment variables (<code>.env</code>) and Firebase credentials (<code>serviceAccountKey.json</code>) have been intentionally removed from this public repository to protect the live database.</p>
 
@@ -129,14 +129,14 @@ MedMinder/
 
 <h2>🙌 Contributors</h2>
 <ul>
-  <li><strong>Ratul Kole</strong> (24CS2011044)</li>
-  <li><strong>Rick Biswas</strong> (24CS2011045)</li>
-  <li><strong>Bodheedipta Bose</strong> (24CS2011021)</li>
-  <li><strong>Sayan Tunga</strong> (24CS2011053)</li>
-  <li><strong>Ajoy Maity</strong> (24CS2011005)</li>
+  <li><strong>Chandana A</strong> (4SN25AI010)</li>
+  <li><strong>Divya</strong> (4SN25AI014)</li>
+  <li><strong>Deepika</strong> (4SN25AI001)</li>
+  <li><strong>Niranjan</strong> (4SN25AI027)</li>
+  
 </ul>
 
 <hr/>
 
 <h2>📜 License</h2>
-<p>This project was developed for academic and learning purposes as a Bachelor of Technology requirement. It is open-source and freely available for development and reference.</p>
+<p>This project was developed for Community project purpose as a Bachelor of Technology requirement. It is open-source and freely available for development and reference.</p>
