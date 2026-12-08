@@ -4,15 +4,7 @@
 A robust, full-stack medication management web application built using HTML, Tailwind CSS, JavaScript, Node.js, and Firebase. It provides intelligent scheduling, secure authentication, and real-time reminder delivery to combat medication non-adherence.
 </p>
 
-<hr/>
 
-<h2>📄 Project Report</h2>
-<p>
-You can view or download the complete project report from the link below:<br/><br/>
-🔗 <a href="https://drive.google.com/file/d/1Sz-zYFxgaQmRoNLfAYmTNQK1hYTS63e7/view?usp=drive_link" target="_blank">Click here to open Project Report</a>
-</p>
-
-<hr/>
 
 <h2>🚀 Live Demo</h2>
 <ul>
@@ -58,11 +50,7 @@ You can view or download the complete project report from the link below:<br/><b
   <li>When marked as taken, a strict 60-minute grace period algorithm evaluates adherence and updates the visual pie charts.</li>
 </ol>
 
-<hr/>
 
-<h2>📂 Project Structure</h2>
-
-<hr/>
 
 <h2>📂 Project Structure</h2>
 
