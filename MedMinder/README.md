@@ -17,7 +17,7 @@ You can view or download the complete project report from the link below:<br/><b
 <h2>🚀 Live Demo</h2>
 <ul>
   <li><strong>Website:</strong> <a href="https://medminder-s4.web.app" target="_blank">https://medminder-s4.web.app</a></li>
-  <li><strong>GitHub Repository:</strong> <a href="https://github.com/chandanaa674-debug/Medication-Management-system-for-old-ages.git" target="_blank"></a></li>
+  
 </ul>
 <p><strong>⚠️ Security Note:</strong> Sensitive environment variables (<code>.env</code>) and Firebase credentials (<code>serviceAccountKey.json</code>) have been intentionally removed from this public repository to protect the live database.</p>
 
